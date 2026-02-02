@@ -1,0 +1,66 @@
+{
+  "name": "js-tail-recursion-opt-rspeedy-plugin",
+  "version": "1.0.0",
+  "description": "Lynx rSpeedy plugin for automatic tail recursion optimization",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.esm.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "test": "jest",
+    "lint": "eslint src/",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "lynx",
+    "rspeedy",
+    "plugin",
+    "tail-recursion",
+    "optimization",
+    "babel",
+    "transform",
+    "performance"
+  ],
+  "author": "Matthew",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JHXSMatthew/js-tail-recursion-opt-rspeedy-plugin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JHXSMatthew/js-tail-recursion-opt-rspeedy-plugin/issues"
+  },
+  "homepage": "https://github.com/JHXSMatthew/js-tail-recursion-opt-rspeedy-plugin#readme",
+  "dependencies": {
+    "unplugin": "^1.0.0"
+  },
+  "peerDependencies": {
+    "@babel/core": ">=7.0.0",
+    "js-tail-recursion-opt-plugin": ">=1.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@rollup/plugin-commonjs": "^25.0.0",
+    "@rollup/plugin-node-resolve": "^15.0.0",
+    "@rollup/plugin-typescript": "^11.0.0",
+    "@types/babel__core": "^7.0.0",
+    "@types/node": "^20.0.0",
+    "eslint": "^8.0.0",
+    "jest": "^29.0.0",
+    "js-tail-recursion-opt-plugin": "^1.0.0",
+    "rollup": "^4.0.0",
+    "tslib": "^2.8.1",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
